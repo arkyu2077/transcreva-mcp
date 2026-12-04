@@ -1,0 +1,16 @@
+interface:
+  display_name: "Transcreva"
+  short_description: "PT-BR audio & video transcript"
+  brand_color: "#0D9488"
+  default_prompt: "Use $transcreva to transcribe this audio or video recording with speaker labels and export timestamps or SRT/VTT subtitles."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "transcreva"
+      description: "Transcribes audio and video in Brazilian Portuguese and 12+ languages, lists and retrieves transcripts, renames speakers, and exports TXT, SRT, VTT, and DOCX."
+      transport: "streamable_http"
+      url: "https://transcreva.net/mcp"
+
+policy:
+  allow_implicit_invocation: true

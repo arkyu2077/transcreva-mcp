@@ -1,6 +1,6 @@
 {
   "name": "transcreva",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Brazilian Portuguese audio and video transcription with speaker diarization and SRT/VTT/DOCX export.",
   "author": {
     "name": "Transcreva",
@@ -18,5 +18,5 @@
     "mcp"
   ],
   "skills": "../../skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.claude.json"
 }

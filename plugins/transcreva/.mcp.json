@@ -1,8 +1,23 @@
 {
   "mcpServers": {
     "transcreva": {
-      "type": "http",
-      "url": "https://transcreva.net/mcp"
+      "url": "https://transcreva.net/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "mcp"
+            ],
+            "authorizationUrl": "https://transcreva.net/oauth/authorize",
+            "tokenUrl": "https://transcreva.net/api/oauth/token",
+            "registrationUrl": "https://transcreva.net/api/oauth/register"
+          }
+        }
+      }
     }
   }
 }

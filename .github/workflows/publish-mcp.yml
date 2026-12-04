@@ -3,6 +3,10 @@ name: Publish to Official MCP Registry
 on:
   push:
     branches: [main]
+    paths:
+      - "server.json"
+      - "bin/**"
+      - "package.json"
   workflow_dispatch:
 
 permissions:
