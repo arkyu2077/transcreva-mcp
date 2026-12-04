@@ -3,7 +3,7 @@
   "version": "1.0.2",
   "description": "Brazilian Portuguese and multilingual audio and video transcription with speaker diarization and SRT, VTT, TXT, and DOCX export.",
   "author": {
-    "name": "Transcreva",
+    "name": "SailorFlow LLC",
     "url": "https://transcreva.net"
   },
   "homepage": "https://transcreva.net",
@@ -26,7 +26,7 @@
     "displayName": "Transcreva",
     "shortDescription": "PT-BR audio & video transcript",
     "longDescription": "Transcribe MP3, M4A, WAV, OGG, OPUS, AAC, FLAC, MP4, MOV, and WEBM recordings into timestamped text, SRT/VTT subtitles, or DOCX documents across Brazilian Portuguese and 12+ languages with speaker diarization and transcript management.",
-    "developerName": "Transcreva",
+    "developerName": "SailorFlow LLC",
     "category": "Productivity",
     "capabilities": [
       "Read",

@@ -11,9 +11,11 @@ Transcribe MP3, M4A, WAV, OGG, OPUS, AAC, FLAC, MP4, MOV, and WEBM recordings in
 
 1. **Account & existing jobs (read-only)**:
    - Call `get_account_quota` to verify your connected account state and remaining allowance.
-   - Call `list_transcriptions` (with optional `search`, `page`, `pageSize`) or `get_transcription` (`id`, optional `format`, `timestamps`, `speakers`, `outputPath`) to inspect or export existing transcripts.
-2. **Start a transcription**:
-   - Call `transcribe_media` with `source` (an accessible HTTPS URL or absolute local path when running the local stdio bridge), optional `language` (default `"pt"`), `diarize`, `format` (`txt`, `srt`, `vtt`, `json`, `docx`), `timestamps`, `speakers`, optional `outputPath`, and `wait`.
+   - Call `list_transcriptions` (with optional `search`, `page`, `pageSize`) or `get_transcription` (`id`, optional `format` `txt`/`srt`/`vtt`/`json`/`docx`, `timestamps`, `speakers`) to inspect or export existing transcripts.
+2. **Transcribe a local file or public URL**:
+   - **Local file**: call `prepare_media_upload` (`filename`, `size_bytes`, optional `content_type`), upload raw bytes via HTTP `PUT` to the returned `uploadUrl` using `headers`, then pass the returned `uploadToken` as `upload_token` to `transcribe_media` (with optional `language` default `"pt"`, `diarize`, `format` `txt`/`srt`/`vtt`/`json`/`docx`, `timestamps`, `speakers`).
+   - **Public HTTP(S) URL**: call `transcribe_media` with `source` (an accessible URL; or an absolute local path only when using the local stdio bridge), optional `language`, `diarize`, `format`, `timestamps`, `speakers`, and `wait`.
+   - If `transcribe_media` returns `status` as `"queued"` or `"processing"`, poll `get_transcription` (`id`, `format`) until `"done"`.
 3. **Manage speaker labels**:
    - Call `rename_speakers` (`id`, optional `title`, `speakers: [{ id, label }]`) to update speaker names after review.
    - Call `delete_transcription` (`id`) only when the user explicitly asks to remove a recording.
