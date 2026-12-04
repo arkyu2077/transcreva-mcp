@@ -1,0 +1,49 @@
+{
+  "name": "transcreva",
+  "version": "1.0.2",
+  "description": "Brazilian Portuguese and multilingual audio and video transcription with speaker diarization and SRT, VTT, TXT, and DOCX export.",
+  "author": {
+    "name": "Transcreva",
+    "url": "https://transcreva.net"
+  },
+  "homepage": "https://transcreva.net",
+  "repository": "https://github.com/arkyu2077/transcreva-mcp",
+  "license": "MIT",
+  "keywords": [
+    "transcription",
+    "speech-to-text",
+    "portuguese",
+    "diarization",
+    "subtitles",
+    "srt",
+    "vtt",
+    "docx",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Transcreva",
+    "shortDescription": "PT-BR audio & video transcript",
+    "longDescription": "Transcribe MP3, M4A, WAV, OGG, OPUS, AAC, FLAC, MP4, MOV, and WEBM recordings into timestamped text, SRT/VTT subtitles, or DOCX documents across Brazilian Portuguese and 12+ languages with speaker diarization and transcript management.",
+    "developerName": "Transcreva",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://transcreva.net",
+    "privacyPolicyURL": "https://transcreva.net/privacidade",
+    "termsOfServiceURL": "https://transcreva.net/termos",
+    "defaultPrompt": [
+      "Transcribe this Portuguese voice note with timestamps and speaker labels",
+      "Generate SRT subtitles from this interview video and rename speakers",
+      "List my recent Transcreva transcriptions and export the latest as DOCX"
+    ],
+    "brandColor": "#0D9488",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  }
+}
