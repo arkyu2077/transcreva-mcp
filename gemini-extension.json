@@ -1,0 +1,12 @@
+{
+  "name": "transcreva",
+  "version": "1.0.1",
+  "description": "Transcribe audio and video into Brazilian Portuguese (and 12+ languages) with speaker diarization and SRT/VTT/DOCX export via Transcreva remote MCP.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "transcreva": {
+      "httpUrl": "https://transcreva.net/api/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}

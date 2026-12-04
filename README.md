@@ -45,6 +45,16 @@ claude mcp add --transport http transcreva https://transcreva.net/api/mcp \
   --header "Authorization: Bearer $TRANSCREVA_API_KEY" --scope user
 ```
 
+#### Gemini CLI
+```bash
+gemini extensions install https://github.com/arkyu2077/transcreva-mcp
+```
+
+#### Google Antigravity
+```bash
+agy plugin install https://github.com/arkyu2077/transcreva-mcp
+```
+
 #### Cursor (`~/.cursor/mcp.json`)
 ```json
 {

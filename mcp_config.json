@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "transcreva": {
+      "serverUrl": "https://transcreva.net/api/mcp"
+    }
+  }
+}
